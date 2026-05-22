@@ -12,7 +12,7 @@ export default function EventCard({ event }) {
         <Card.Title>{event.name}</Card.Title>
         <Card.Description>
           {event.description}
-          <Counter />
+          <Counter datetime={event.datetime} />
         </Card.Description>
       </Card.Header>
       <Card.Footer>
